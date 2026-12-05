@@ -1,0 +1,4 @@
+numpy
+pandas
+matplotlib
+scikit-learn   # only for reference baselines / correctness checks, NOT for your own implementations
