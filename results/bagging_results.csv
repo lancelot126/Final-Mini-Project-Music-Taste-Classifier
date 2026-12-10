@@ -1,0 +1,7 @@
+split,model,n_trees,accuracy,acc_std,macroF1,f1_std,oob_accuracy,fit_seconds
+random,single tree (unlimited),1,0.4108,0.0014,0.3777,0.0002,,
+random,bagged trees,100,0.5377,0.0066,0.4971,0.0068,0.5076,42.4526
+random,random forest,100,0.538,0.0104,0.4928,0.0142,0.5151,14.437
+artist-grouped,single tree (unlimited),1,0.3503,0.0281,0.3187,0.0252,,
+artist-grouped,bagged trees,100,0.4498,0.0321,0.4134,0.0246,0.533,42.1368
+artist-grouped,random forest,100,0.4609,0.0363,0.4173,0.0282,0.5438,14.5004

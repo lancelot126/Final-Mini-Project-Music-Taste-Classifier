@@ -1,0 +1,105 @@
+split,model,genre,f1
+random,softmax (ours),classical,0.853
+random,softmax (ours),jazz,0.307
+random,softmax (ours),blues,0.234
+random,softmax (ours),country,0.403
+random,softmax (ours),pop,0.325
+random,softmax (ours),hip-hop,0.365
+random,softmax (ours),reggae,0.347
+random,softmax (ours),house,0.391
+random,softmax (ours),techno,0.763
+random,softmax (ours),hard-rock,0.223
+random,softmax (ours),metal,0.252
+random,softmax (ours),heavy-metal,0.596
+random,softmax (ours),MACRO AVG,0.422
+random,tree (depth 8),classical,0.886
+random,tree (depth 8),jazz,0.343
+random,tree (depth 8),blues,0.157
+random,tree (depth 8),country,0.232
+random,tree (depth 8),pop,0.224
+random,tree (depth 8),hip-hop,0.33
+random,tree (depth 8),reggae,0.386
+random,tree (depth 8),house,0.363
+random,tree (depth 8),techno,0.71
+random,tree (depth 8),hard-rock,0.244
+random,tree (depth 8),metal,0.195
+random,tree (depth 8),heavy-metal,0.601
+random,tree (depth 8),MACRO AVG,0.389
+random,random forest (50),classical,0.9
+random,random forest (50),jazz,0.459
+random,random forest (50),blues,0.269
+random,random forest (50),country,0.43
+random,random forest (50),pop,0.319
+random,random forest (50),hip-hop,0.398
+random,random forest (50),reggae,0.427
+random,random forest (50),house,0.505
+random,random forest (50),techno,0.795
+random,random forest (50),hard-rock,0.318
+random,random forest (50),metal,0.342
+random,random forest (50),heavy-metal,0.661
+random,random forest (50),MACRO AVG,0.485
+random,"AdaBoost (depth 5, 150)",classical,0.841
+random,"AdaBoost (depth 5, 150)",jazz,0.345
+random,"AdaBoost (depth 5, 150)",blues,0.209
+random,"AdaBoost (depth 5, 150)",country,0.354
+random,"AdaBoost (depth 5, 150)",pop,0.277
+random,"AdaBoost (depth 5, 150)",hip-hop,0.347
+random,"AdaBoost (depth 5, 150)",reggae,0.361
+random,"AdaBoost (depth 5, 150)",house,0.462
+random,"AdaBoost (depth 5, 150)",techno,0.763
+random,"AdaBoost (depth 5, 150)",hard-rock,0.276
+random,"AdaBoost (depth 5, 150)",metal,0.358
+random,"AdaBoost (depth 5, 150)",heavy-metal,0.595
+random,"AdaBoost (depth 5, 150)",MACRO AVG,0.432
+artist-grouped,softmax (ours),classical,0.664
+artist-grouped,softmax (ours),jazz,0.341
+artist-grouped,softmax (ours),blues,0.23
+artist-grouped,softmax (ours),country,0.413
+artist-grouped,softmax (ours),pop,0.306
+artist-grouped,softmax (ours),hip-hop,0.313
+artist-grouped,softmax (ours),reggae,0.401
+artist-grouped,softmax (ours),house,0.312
+artist-grouped,softmax (ours),techno,0.813
+artist-grouped,softmax (ours),hard-rock,0.128
+artist-grouped,softmax (ours),metal,0.188
+artist-grouped,softmax (ours),heavy-metal,0.641
+artist-grouped,softmax (ours),MACRO AVG,0.396
+artist-grouped,tree (depth 8),classical,0.63
+artist-grouped,tree (depth 8),jazz,0.397
+artist-grouped,tree (depth 8),blues,0.102
+artist-grouped,tree (depth 8),country,0.291
+artist-grouped,tree (depth 8),pop,0.253
+artist-grouped,tree (depth 8),hip-hop,0.263
+artist-grouped,tree (depth 8),reggae,0.39
+artist-grouped,tree (depth 8),house,0.256
+artist-grouped,tree (depth 8),techno,0.797
+artist-grouped,tree (depth 8),hard-rock,0.154
+artist-grouped,tree (depth 8),metal,0.184
+artist-grouped,tree (depth 8),heavy-metal,0.556
+artist-grouped,tree (depth 8),MACRO AVG,0.356
+artist-grouped,random forest (50),classical,0.721
+artist-grouped,random forest (50),jazz,0.416
+artist-grouped,random forest (50),blues,0.226
+artist-grouped,random forest (50),country,0.406
+artist-grouped,random forest (50),pop,0.256
+artist-grouped,random forest (50),hip-hop,0.345
+artist-grouped,random forest (50),reggae,0.458
+artist-grouped,random forest (50),house,0.369
+artist-grouped,random forest (50),techno,0.801
+artist-grouped,random forest (50),hard-rock,0.205
+artist-grouped,random forest (50),metal,0.21
+artist-grouped,random forest (50),heavy-metal,0.635
+artist-grouped,random forest (50),MACRO AVG,0.421
+artist-grouped,"AdaBoost (depth 5, 150)",classical,0.675
+artist-grouped,"AdaBoost (depth 5, 150)",jazz,0.367
+artist-grouped,"AdaBoost (depth 5, 150)",blues,0.201
+artist-grouped,"AdaBoost (depth 5, 150)",country,0.371
+artist-grouped,"AdaBoost (depth 5, 150)",pop,0.227
+artist-grouped,"AdaBoost (depth 5, 150)",hip-hop,0.297
+artist-grouped,"AdaBoost (depth 5, 150)",reggae,0.364
+artist-grouped,"AdaBoost (depth 5, 150)",house,0.366
+artist-grouped,"AdaBoost (depth 5, 150)",techno,0.768
+artist-grouped,"AdaBoost (depth 5, 150)",hard-rock,0.194
+artist-grouped,"AdaBoost (depth 5, 150)",metal,0.235
+artist-grouped,"AdaBoost (depth 5, 150)",heavy-metal,0.548
+artist-grouped,"AdaBoost (depth 5, 150)",MACRO AVG,0.384

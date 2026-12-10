@@ -1,4 +1,6 @@
 """Multinomial logistic regression (softmax) implemented from scratch with NumPy."""
+import time
+
 import numpy as np
 
 
@@ -30,15 +32,19 @@ class SoftmaxRegression:
         Y = np.eye(k)[y]
         self.W, self.b = np.zeros((d, k)), np.zeros(k)
         Yv = np.eye(k)[y_val] if y_val is not None else None
-        self.history = {"train_loss": [], "val_loss": []}
+        self.history = {"train_loss": [], "val_loss": [], "time": []}   # "time" = cumulative seconds spent updating
         bs = n if self.batch_size is None else self.batch_size
+        elapsed = 0.0
         for _ in range(self.epochs):
+            t0 = time.perf_counter()
             perm = rng.permutation(n)
             for s in range(0, n, bs):
                 idx = perm[s:s + bs]
                 gW, gb = self._grad(X[idx], Y[idx])
                 self.W -= self.lr * gW
                 self.b -= self.lr * gb
+            elapsed += time.perf_counter() - t0
+            self.history["time"].append(elapsed)
             self.history["train_loss"].append(self._loss(X, Y))
             if X_val is not None:
                 self.history["val_loss"].append(self._loss(X_val, Yv))

@@ -1,0 +1,15 @@
+,random,artist-grouped
+acousticness,0.3515,0.3924
+instrumentalness,0.1655,0.1702
+danceability,0.1436,0.1347
+duration_ms,0.0689,0.06
+speechiness,0.0625,0.0571
+tempo,0.0469,0.0387
+loudness,0.0448,0.0518
+energy,0.0444,0.0408
+valence,0.0364,0.026
+liveness,0.0149,0.012
+key,0.0091,0.0074
+explicit,0.0068,0.0053
+mode,0.0044,0.0033
+time_signature,0.0005,0.0003

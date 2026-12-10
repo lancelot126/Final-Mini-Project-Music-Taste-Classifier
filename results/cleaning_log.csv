@@ -1,0 +1,6 @@
+step,rows
+Raw dataset,114000
+Selected 12 genres,12000
+After dropping missing values,12000
+After dropping failed audio analysis,11999
+After removing multi-genre tracks and duplicates,7833

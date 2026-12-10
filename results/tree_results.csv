@@ -1,0 +1,13 @@
+split,model,accuracy_mean,accuracy_std,macroF1_mean,macroF1_std,fit_seconds,depth_or_size
+random,majority,0.1221,0.0,0.0181,0.0,0.0,
+random,softmax (ours),0.4801,0.0115,0.4269,0.0138,0.1628,
+random,tree (depth chosen on val),0.4392,0.0117,0.403,0.0118,0.1928,9.6
+random,tree (unlimited depth),0.4075,0.0052,0.3747,0.0042,0.6909,26.4
+random,bagged trees (50),0.517,0.0105,0.4752,0.0098,25.212,
+random,random forest (50),0.532,0.0085,0.4864,0.0105,8.797,
+artist-grouped,majority,0.0868,0.0339,0.0132,0.0048,0.0,
+artist-grouped,softmax (ours),0.4476,0.0303,0.3945,0.0157,0.1615,
+artist-grouped,tree (depth chosen on val),0.3939,0.0388,0.3599,0.0333,0.1737,8.8
+artist-grouped,tree (unlimited depth),0.3633,0.027,0.3297,0.0237,0.6589,25.4
+artist-grouped,bagged trees (50),0.4547,0.0244,0.4171,0.0204,24.9691,
+artist-grouped,random forest (50),0.468,0.0333,0.4262,0.0276,8.6017,

@@ -1,0 +1,19 @@
+model,metric,gap_mean,gap_std
+majority,accuracy,0.0198,0.0318
+majority,macro_f1,0.0028,0.0045
+nearest centroid,accuracy,0.0097,0.0525
+nearest centroid,macro_f1,0.0189,0.0212
+softmax (default),accuracy,0.0264,0.045
+softmax (default),macro_f1,0.0291,0.0176
+softmax (tuned),accuracy,0.0286,0.0473
+softmax (tuned),macro_f1,0.0308,0.0199
+tree (val depth),accuracy,0.0429,0.0403
+tree (val depth),macro_f1,0.0434,0.0264
+tree (unlimited),accuracy,0.041,0.0428
+tree (unlimited),macro_f1,0.0453,0.0228
+bagged trees,accuracy,0.0491,0.0508
+bagged trees,macro_f1,0.0537,0.0275
+random forest,accuracy,0.0482,0.0489
+random forest,macro_f1,0.053,0.0314
+AdaBoost,accuracy,0.0356,0.0462
+AdaBoost,macro_f1,0.0365,0.0209
